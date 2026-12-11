@@ -28,7 +28,7 @@ jobs:
       uses: actions/checkout@v3
 
     - name: Setup latest Swift version
-      uses: swift-actions/setup-swift@v1
+      uses: swift-actions/setup-swift@cdbe0f7f4c77929b6580e71983e8606e55ffe7e4 # v1.26.0
 
     - name: Initialize CodeQL
       uses: github/codeql-action/init@v2
